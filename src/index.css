@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coffee-cream: #FDFBF7;
+  --color-coffee-latte: #E6D5C3;
+  --color-coffee-wood: #8B5E3C;
+  --color-coffee-ink: #2C1E12;
+  --color-coffee-accent: #D4A373;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-coffee-cream text-coffee-ink font-sans antialiased;
+  }
+}
+
+.ins-card {
+  @apply bg-white rounded-2xl shadow-sm border border-coffee-latte/30 overflow-hidden;
+}
+
+.ins-button {
+  @apply px-6 py-2 rounded-full bg-coffee-wood text-white font-medium transition-all hover:bg-coffee-ink active:scale-95 disabled:opacity-50;
+}
+
+.ins-button-outline {
+  @apply px-6 py-2 rounded-full border border-coffee-wood text-coffee-wood font-medium transition-all hover:bg-coffee-wood hover:text-white active:scale-95;
+}
+
